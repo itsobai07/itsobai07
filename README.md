@@ -1,4 +1,6 @@
-<a href="https://obai-sy.com"><img src="images/obai.jpg" alt="Obai Al Samman: a pilot in a white helmet with glowing eyes in a dark visor" width="100%"></a>
+# Hi, I’m Obai
+
+[![Obai Al Samman: a pilot in a white helmet with glowing eyes in a dark visor](images/obai.jpg)](https://obai-sy.com)
 
 I design and build websites, apps and tools, from the first sketch to the day they go live. I work from Damascus, in Arabic and English, and I am in my third year at university.
 
@@ -21,7 +23,7 @@ The code of these three is private. The work itself is easy to see.
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/itsobai07/nexus"><img src="images/nexus.jpg" alt="NYX, the assistant in Nexus, in his five themes" width="100%"></a><br><b><a href="https://github.com/itsobai07/nexus">Nexus</a></b><br>A desktop on top of Windows with an assistant, NYX, who uses the PC with you and asks before anything risky. Works from the iPhone too.<br><sub>Python, JavaScript, three.js, C#</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/itsobai07/Baton"><img src="images/baton.jpg" alt="Baton: one coding agent picks up the note another one left" width="100%"></a><br><b><a href="https://github.com/itsobai07/Baton">Baton</a></b><br>Hand a coding task from one AI agent to another without explaining it again, even when a usage limit cuts it off.<br><sub>Node.js, Git, GitHub Actions</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/Baton"><img src="images/baton.jpg" alt="A relay race: a tired robot hands a baton with a note to the next one" width="100%"></a><br><b><a href="https://github.com/itsobai07/Baton">Baton</a></b><br>Hand a coding task from one AI agent to another without explaining it again, even when a usage limit cuts it off.<br><sub>Node.js, Git, GitHub Actions</sub></td>
 <td width="33%" valign="top"><a href="https://obai-sy.com/#project-abo-al-noor"><img src="images/abo-al-noor.jpg" alt="Three moods of Abo Al Noor, from friendly to furious" width="100%"></a><br><b><a href="https://obai-sy.com/#project-abo-al-noor">Abo Al Noor</a></b>, in development<br>An iPhone reminder app with a character who loses patience when you ignore him, in English and Syrian Arabic.<br><sub>Swift, SwiftUI, WidgetKit</sub></td>
 </tr>
 </table>
@@ -32,8 +34,8 @@ Each one started with something that went wrong in the projects above.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/itsobai07/pointproof"><img src="images/pointproof.jpg" alt="Seen from the side: a sheet of glass lies on top of a web page, and the pointer hits the glass instead of the button" width="100%"></a><br><b><a href="https://github.com/itsobai07/pointproof">Pointproof</a></b><br>Finds the buttons on your website that a real mouse or finger can not press. Checks Arabic pages too.<br><sub>Node.js, no dependencies</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/itsobai07/approve"><img src="images/approve.jpg" alt="A poster, freshly stamped: Approved" width="100%"></a><br><b><a href="https://github.com/itsobai07/approve">Approve</a></b><br>Send a client one link. They press Approve, or write what to change. Runs on your own free Cloudflare account.<br><sub>Cloudflare Workers, D1</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/pointproof"><img src="images/pointproof.jpg" alt="A small robot presses the button of a cardboard shop, but a big cookie lies on top of it" width="100%"></a><br><b><a href="https://github.com/itsobai07/pointproof">Pointproof</a></b><br>Finds the buttons on your website that a real mouse or finger can not press. Checks Arabic pages too.<br><sub>Node.js, no dependencies</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/approve"><img src="images/approve.jpg" alt="Two small robots cheer beside a poster that has just been stamped" width="100%"></a><br><b><a href="https://github.com/itsobai07/approve">Approve</a></b><br>Send a client one link. They press Approve, or write what to change. Runs on your own free Cloudflare account.<br><sub>Cloudflare Workers, D1</sub></td>
 <td width="33%" valign="top"><a href="https://github.com/itsobai07/pretend-pc"><img src="images/pretend-pc.jpg" alt="A small robot at a cardboard computer, surprised by an Update window" width="100%"></a><br><b><a href="https://github.com/itsobai07/pretend-pc">Pretend PC</a></b><br>A make-believe computer for testing AI assistants, without touching a real one.<br><sub>Python, one file</sub></td>
 </tr>
 </table>
