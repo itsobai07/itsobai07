@@ -21,8 +21,20 @@ The code of these three is private. The work itself is easy to see.
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/itsobai07/nexus"><img src="images/nexus.jpg" alt="Nexus on a laptop and on two phones" width="100%"></a><br><b><a href="https://github.com/itsobai07/nexus">Nexus</a></b><br>A desktop on top of Windows with an assistant, NYX, who uses the PC with you and asks before anything risky. Works from the iPhone too.<br><sub>Python, JavaScript, three.js, C#</sub></td>
-<td width="33%" valign="top"><a href="https://github.com/itsobai07/Baton"><img src="images/baton.jpg" alt="Baton: one coding agent picks up the note another one left" width="100%"></a><br><b><a href="https://github.com/itsobai07/Baton">Baton</a></b><br>Hand a coding task from one AI agent to another without explaining it again. Plain files, no dependencies.<br><sub>Node.js, Git, GitHub Actions</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/Baton"><img src="images/baton.jpg" alt="Baton: one coding agent picks up the note another one left" width="100%"></a><br><b><a href="https://github.com/itsobai07/Baton">Baton</a></b><br>Hand a coding task from one AI agent to another without explaining it again, even when a usage limit cuts it off.<br><sub>Node.js, Git, GitHub Actions</sub></td>
 <td width="33%" valign="top"><a href="https://obai-sy.com/#project-abo-al-noor"><img src="images/abo-al-noor.jpg" alt="Three moods of Abo Al Noor, from friendly to furious" width="100%"></a><br><b><a href="https://obai-sy.com/#project-abo-al-noor">Abo Al Noor</a></b>, in development<br>An iPhone reminder app with a character who loses patience when you ignore him, in English and Syrian Arabic.<br><sub>Swift, SwiftUI, WidgetKit</sub></td>
+</tr>
+</table>
+
+## Small tools, free to use
+
+Each one started with something that went wrong in the projects above.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/pointproof"><img src="images/pointproof.jpg" alt="A shop on a phone. Its order button is hidden under a cookie bar and marked in red." width="100%"></a><br><b><a href="https://github.com/itsobai07/pointproof">Pointproof</a></b><br>Finds the buttons on your website that a real mouse or finger can not press. Checks Arabic pages too.<br><sub>Node.js, no dependencies</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/approve"><img src="images/approve.jpg" alt="A poster with a green stamp: Approved" width="100%"></a><br><b><a href="https://github.com/itsobai07/approve">Approve</a></b><br>Send a client one link. They press Approve, or write what to change. Runs on your own free Cloudflare account.<br><sub>Cloudflare Workers, D1</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/itsobai07/pretend-pc"><img src="images/pretend-pc.jpg" alt="The story of an assistant that types without looking and restarts the PC" width="100%"></a><br><b><a href="https://github.com/itsobai07/pretend-pc">Pretend PC</a></b><br>A make-believe computer for testing AI assistants, without touching a real one.<br><sub>Python, one file</sub></td>
 </tr>
 </table>
 
