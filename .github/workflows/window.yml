@@ -1,0 +1,29 @@
+# Puts the right view into the window on the profile: day, dusk or night in Damascus.
+# The picture lives alone on the branch "window", so the history of this page stays quiet.
+name: window
+on:
+  schedule:
+    - cron: "50 2 * * *"   # 05:50 in Damascus, first light
+    - cron: "5 4 * * *"    # 07:05, day
+    - cron: "5 14 * * *"   # 17:05, the lights go on
+    - cron: "35 15 * * *"  # 18:35, night
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["images/window-*.webp", ".github/workflows/window.yml"]
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look at the clock in Damascus
+        run: |
+          now=$(TZ=Asia/Damascus date +%H%M); now=$((10#$now)); view=night
+          if [ "$now" -ge 700 ] && [ "$now" -lt 1700 ]; then view=day; elif { [ "$now" -ge 545 ] && [ "$now" -lt 700 ]; } || { [ "$now" -ge 1700 ] && [ "$now" -lt 1830 ]; }; then view=dusk; fi
+          echo "$now in Damascus: $view"
+          mkdir out; cp "images/window-$view.webp" out/window.webp; cd out
+          git init -q -b window; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add window.webp; git commit -qm "The window: $view"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" window
